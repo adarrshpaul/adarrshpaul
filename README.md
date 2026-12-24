@@ -1,31 +1,50 @@
-# 💫 About Me:
-An experienced programmer, proficient in JavaScript. <br><br>Experienced in building applications for back-end and front-end. <br><br>Understanding of cloud architecture, hands-on experience with cloud platforms like AWS. Good knowledge of common <br>security vulnerabilities, such as XSS, CSRF, SSRF attacks. <br><br>Basic knowledge of Python and Natural Language Processing (NLP) techniques and tools, with experience <br>developing Python applications for NLP tasks such as text classification, sentiment <br>analysis, and information extraction.
+<a href="https://paulcreates.online">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" width="100%" alt="Industrial tools that run in a browser. AI that runs on your device.">
+  </picture>
+</a>
 
+I'm Adarrsh. I write process-automation software at Siemens in Bengaluru, and on my own time I build the things below. The first three open in your browser, with nothing to install.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adarrshpaul) [![Twitter](https://img.shields.io/badge/Twitter-%231DA1F2.svg?logo=Twitter&logoColor=white)](https://twitter.com/adarrsh_dev) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/adarrshpaul) 
+**[paulcreates.online](https://paulcreates.online)** · [Blog](https://paulcreates.online/blog) · [LinkedIn](https://www.linkedin.com/in/adarrsh-paul/) · [Email](mailto:adarrshdeveloper@gmail.com)
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Erlang](https://img.shields.io/badge/Erlang-white.svg?style=for-the-badge&logo=erlang&logoColor=a90533) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) 	![Neo4J](https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white) 	![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=adarrshpaul&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=adarrshpaul&theme=synthwave&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=adarrshpaul&theme=synthwave&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## OpenPLC Web Studio
 
-## 🐦 Latest Tweet
-[![](https://gtce.itsvg.in/api?username=adarrsh_dev)](https://github.com/VishwaGauravIn/github-twitter-card-embed)
+<a href="https://paulcreates.online/tools/openplc"><img src="assets/openplc.jpg" width="100%" alt="OpenPLC Web Studio running a motor starter lab: ladder diagram on the left, a simulated motor and push buttons on the right"></a>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+`Live` An online PLC simulator with 13 labs for ladder, structured text and function blocks (IEC 61131-3). Your program runs in the tab on a Rust/WASM runtime.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=adarrshpaul&limit=5&theme=dark&combine_all_yearly_contributions=true)
+[Open the studio](https://paulcreates.online/tools/openplc) · [About the project](https://paulcreates.online/openplc-web-studio)
 
----
-[![](https://visitcount.itsvg.in/api?id=adarrshpaul&icon=0&color=0)](https://visitcount.itsvg.in)
+## EdgeOperator
 
-  ## 💰 You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/1) 
+<a href="https://github.com/adarrshpaul/on-device-chat">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/edge-dark.png">
+    <img src="assets/edge-light.png" width="100%" alt="The EdgeOperator chat panel next to its install command, npm install on-device-chat">
+  </picture>
+</a>
 
-  
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+`npm` An assistant that reads the page you're on, lists what you can do there and does it for you, using Gemini Nano or a small model in your browser. One script tag adds it to a site.
+
+[Code](https://github.com/adarrshpaul/on-device-chat) · [npm](https://www.npmjs.com/package/on-device-chat) · [Try it on my site](https://paulcreates.online)
+
+## AASX Voyager
+
+<a href="https://paulcreates.online/tools/aasx"><img src="assets/aasx.jpg" width="100%" alt="AASX Voyager showing the manufacturer name element of a sample digital nameplate"></a>
+
+`Prototype` Opens AASX digital-twin packages (IEC 63278) with a Rust/WASM parser, so the files stay on your device.
+
+[Explore a package](https://paulcreates.online/tools/aasx) · [About the project](https://paulcreates.online/aasx-viewer) · [npm](https://www.npmjs.com/package/aasx-viewer)
+
+## Smaller tools, with source
+
+- **[ot-tag-gateway](https://github.com/adarrshpaul/ot-tag-gateway)** (Python) drops Sparkplug B samples that arrive before the node's birth message, or with bad quality, and says why.
+- **[coap-verified](https://github.com/adarrshpaul/coap-verified)** (Rust) is a `no_std` CoAP parser and encoder that never touches a socket, tested against the RFC 7252 vectors.
+- **[mongodb-ephemeral-server](https://github.com/adarrshpaul/mongodb-ephemeral-server)** (TypeScript) starts an in-memory MongoDB for parallel Node.js tests.
+
+## Writing
+
+- [How much does a 2 to 4-bit KV cache cost LFM3-1.7B?](https://paulcreates.online/blog/lfm3-kv-cache-low-bit)
+- [Searching my own files with 4-bit vectors](https://paulcreates.online/blog/turboquant-file-search)
