@@ -1,10 +1,3 @@
-<a href="https://paulcreates.online">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-banner-dark.png">
-    <img src="assets/portrait-banner-light.png" width="100%" alt="Libraries for digital twins and small devices. Portrait of Adarrsh Paul in sunglasses on an orange sunburst.">
-  </picture>
-</a>
-
 <h1 align="center">Hi, I'm Adarrsh 👋</h1>
 
 <p align="center">Senior Software Engineer at Siemens · Bengaluru 🇮🇳 · Rust, TypeScript and Python</p>
