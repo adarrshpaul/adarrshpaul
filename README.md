@@ -18,7 +18,7 @@
 </p>
 
 - 🏭 7 years in software, now in process automation at **Siemens**: sensors, telemetry and firmware updates on AWS
-- 📦 On my own time: **[aasx-parser](https://www.npmjs.com/package/aasx-parser)** for digital twins and **[coap-verified](https://github.com/adarrshpaul/coap-verified)** for small devices
+- 📦 On my own time: **[aasx-voyager](https://github.com/adarrshpaul/aasx-voyager)** for digital twins and **[coap-verified](https://github.com/adarrshpaul/coap-verified)** for small devices
 - ✍️ I [write about what I measure](https://paulcreates.online/blog)
 
 <p align="center"><img src="assets/stack.svg" alt="Rust, WebAssembly, TypeScript, Python, Node.js, Angular, React, AWS and Cloudflare"></p>
@@ -39,7 +39,7 @@ npx aasx-parser to-json demo.aasx -o env.json # export it as JSON
 - **[aasx-viewer](https://www.npmjs.com/package/aasx-viewer)** is a web component for React, Angular, Vue, Svelte and plain HTML.
 - **[aasx-viewmodel](https://www.npmjs.com/package/aasx-viewmodel)** turns the parsed file into data the viewer can show.
 
-[Open a file in your browser](https://aasx.paulcreates.online/) · [Guide and limits](https://paulcreates.online/aasx-viewer) · MIT or Apache-2.0
+[Source on GitHub](https://github.com/adarrshpaul/aasx-voyager) · [Open a file in your browser](https://aasx.paulcreates.online/) · [Guide and limits](https://paulcreates.online/aasx-viewer) · MIT or Apache-2.0
 
 ## 🔐 coap-verified
 
