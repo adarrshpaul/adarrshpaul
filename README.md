@@ -1,50 +1,65 @@
 <a href="https://paulcreates.online">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Industrial tools that run in a browser. AI that runs on your device.">
+    <img src="assets/banner-light.png" width="100%" alt="Libraries for digital twins and small devices. Portrait of Adarrsh Paul in sunglasses on an orange sunburst.">
   </picture>
 </a>
 
-I'm Adarrsh. I write process-automation software at Siemens in Bengaluru, and on my own time I build the things below. The first three open in your browser, with nothing to install.
+<h1 align="center">Hi, I'm Adarrsh 👋</h1>
 
-**[paulcreates.online](https://paulcreates.online)** · [Blog](https://paulcreates.online/blog) · [LinkedIn](https://www.linkedin.com/in/adarrsh-paul/) · [Email](mailto:adarrshdeveloper@gmail.com)
+<p align="center">Senior Software Engineer at Siemens · Bengaluru 🇮🇳 · Rust, TypeScript and Python</p>
 
-## OpenPLC Web Studio
+<p align="center">
+  <a href="https://paulcreates.online"><img src="assets/link-site.svg" alt="paulcreates.online"></a>
+  <a href="https://www.npmjs.com/~adarrsh_dev"><img src="assets/link-npm.svg" alt="npm"></a>
+  <a href="https://www.linkedin.com/in/adarrsh-paul/"><img src="assets/link-linkedin.svg" alt="LinkedIn"></a>
+  <a href="https://paulcreates.online/Adarrsh-Paul-Resume.pdf"><img src="assets/link-resume.svg" alt="Résumé"></a>
+  <a href="mailto:adarrshdeveloper@gmail.com"><img src="assets/link-email.svg" alt="Email"></a>
+</p>
 
-<a href="https://paulcreates.online/tools/openplc"><img src="assets/openplc.jpg" width="100%" alt="OpenPLC Web Studio running a motor starter lab: ladder diagram on the left, a simulated motor and push buttons on the right"></a>
+- 🏭 7 years in software, now in process automation at **Siemens**: sensors, telemetry and firmware updates on AWS
+- 📦 On my own time: **[aasx-parser](https://www.npmjs.com/package/aasx-parser)** for digital twins and **[coap-verified](https://github.com/adarrshpaul/coap-verified)** for small devices
+- ✍️ I [write about what I measure](https://paulcreates.online/blog)
 
-`Live` An online PLC simulator with 13 labs for ladder, structured text and function blocks (IEC 61131-3). Your program runs in the tab on a Rust/WASM runtime.
+<p align="center"><img src="assets/stack.svg" alt="Rust, WebAssembly, TypeScript, Python, Node.js, Angular, React, AWS and Cloudflare"></p>
 
-[Open the studio](https://paulcreates.online/tools/openplc) · [About the project](https://paulcreates.online/openplc-web-studio)
+## 📦 aasx-parser and aasx-viewer
 
-## EdgeOperator
+An `.aasx` file holds the digital twin of a machine: its nameplate, technical data and manuals (the Asset Administration Shell, IEC 63278). These packages open one in JavaScript and show it on a page.
 
-<a href="https://github.com/adarrshpaul/on-device-chat">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/edge-dark.png">
-    <img src="assets/edge-light.png" width="100%" alt="The EdgeOperator chat panel next to its install command, npm install on-device-chat">
-  </picture>
-</a>
+```bash
+npx aasx-parser sample -o demo.aasx           # make a sample file
+npx aasx-parser inspect demo.aasx             # list what's inside
+npx aasx-parser to-json demo.aasx -o env.json # export it as JSON
+```
 
-`npm` An assistant that reads the page you're on, lists what you can do there and does it for you, using Gemini Nano or a small model in your browser. One script tag adds it to a site.
+<a href="https://aasx.paulcreates.online/"><img src="assets/aasx.jpg" width="100%" alt="An AASX file open in the online viewer, showing the manufacturer name on a sample digital nameplate"></a>
 
-[Code](https://github.com/adarrshpaul/on-device-chat) · [npm](https://www.npmjs.com/package/on-device-chat) · [Try it on my site](https://paulcreates.online)
+- **[aasx-parser](https://www.npmjs.com/package/aasx-parser)** reads the file in Node.js, browsers and Cloudflare Workers. It's Rust compiled to WebAssembly, and the file is never uploaded.
+- **[aasx-viewer](https://www.npmjs.com/package/aasx-viewer)** is a web component for React, Angular, Vue, Svelte and plain HTML.
+- **[aasx-viewmodel](https://www.npmjs.com/package/aasx-viewmodel)** turns the parsed file into data the viewer can show.
 
-## AASX Voyager
+[Open a file in your browser](https://aasx.paulcreates.online/) · [Guide and limits](https://paulcreates.online/aasx-viewer) · MIT or Apache-2.0
 
-<a href="https://paulcreates.online/tools/aasx"><img src="assets/aasx.jpg" width="100%" alt="AASX Voyager showing the manufacturer name element of a sample digital nameplate"></a>
+## 🔐 coap-verified
 
-`Prototype` Opens AASX digital-twin packages (IEC 63278) with a Rust/WASM parser, so the files stay on your device.
+[![CI](https://github.com/adarrshpaul/coap-verified/actions/workflows/ci.yml/badge.svg)](https://github.com/adarrshpaul/coap-verified/actions/workflows/ci.yml)
 
-[Explore a package](https://paulcreates.online/tools/aasx) · [About the project](https://paulcreates.online/aasx-viewer) · [npm](https://www.npmjs.com/package/aasx-viewer)
+CoAP is the small UDP cousin of HTTP that sensors, locks and meters speak. This is a Rust implementation, with TypeScript and Python packages in the same repo.
 
-## Smaller tools, with source
+<a href="https://coap-verified.pages.dev"><img src="assets/coap.png" width="100%" alt="The live demo: the same recorded unlock message opens the door without encryption and is refused by the encrypted one"></a>
+
+- **Checked by other people's software:** libcoap reads the same random bytes as this parser, and Eclipse Californium runs its ETSI tests against it.
+- **Open about its limits:** the Kani proofs cover seven properties on short inputs, not the whole library. [The evidence page](https://github.com/adarrshpaul/coap-verified/blob/main/docs/EVIDENCE.md) lists what's proven and every fault found so far.
+- **Runs without a heap** on microcontrollers.
+
+[Attack the two doors](https://coap-verified.pages.dev) · [Code](https://github.com/adarrshpaul/coap-verified) · Build from source for now
+
+## 🧰 More libraries and tools
 
 - **[ot-tag-gateway](https://github.com/adarrshpaul/ot-tag-gateway)** (Python) drops Sparkplug B samples that arrive before the node's birth message, or with bad quality, and says why.
-- **[coap-verified](https://github.com/adarrshpaul/coap-verified)** (Rust) is a `no_std` CoAP parser and encoder that never touches a socket, tested against the RFC 7252 vectors.
+- **[on-device-chat](https://github.com/adarrshpaul/on-device-chat)** (TypeScript) adds an assistant to a web page that runs on Gemini Nano or a small model in the browser.
 - **[mongodb-ephemeral-server](https://github.com/adarrshpaul/mongodb-ephemeral-server)** (TypeScript) starts an in-memory MongoDB for parallel Node.js tests.
+- **[skillopt-engine](https://github.com/adarrshpaul/skillopt-engine)** (Python) is an experiment that hands a coding goal to planner, developer and reviewer agents.
 
-## Writing
-
-- [How much does a 2 to 4-bit KV cache cost LFM3-1.7B?](https://paulcreates.online/blog/lfm3-kv-cache-low-bit)
-- [Searching my own files with 4-bit vectors](https://paulcreates.online/blog/turboquant-file-search)
+I also made [OpenPLC Web Studio](https://paulcreates.online/tools/openplc), a PLC simulator with 13 labs that runs in a browser tab.
