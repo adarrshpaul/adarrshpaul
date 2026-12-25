@@ -1,7 +1,7 @@
 <a href="https://paulcreates.online">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" width="100%" alt="Libraries for digital twins and small devices. Portrait of Adarrsh Paul in sunglasses on an orange sunburst.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/portrait-banner-dark.png">
+    <img src="assets/portrait-banner-light.png" width="100%" alt="Libraries for digital twins and small devices. Portrait of Adarrsh Paul in sunglasses on an orange sunburst.">
   </picture>
 </a>
 
